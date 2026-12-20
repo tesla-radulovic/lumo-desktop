@@ -4,6 +4,7 @@
   rustPlatform,
   fetchFromGitHub,
   fetchNpmDeps,
+  aws-lc,
   cargo-tauri,
   cmake,
   glib-networking,
@@ -52,6 +53,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   ++ lib.optionals stdenv.hostPlatform.isLinux [ wrapGAppsHook3 ];
 
   buildInputs = [
+    aws-lc
     openssl
   ]
   ++ lib.optionals stdenv.hostPlatform.isLinux [
