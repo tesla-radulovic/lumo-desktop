@@ -14,7 +14,7 @@ The desktop binary is what adds **local filesystem**, **shell/bash**, and
 
 ```nix
 {
-  inputs.lumo-desktop.url = "git+ssh://git@github.com/tesla-radulovic/lumo-desktop.git";
+  inputs.lumo-desktop.url = "github:tesla-radulovic/lumo-desktop";
   inputs.lumo-desktop.inputs.nixpkgs.follows = "nixpkgs";
 }
 ```
@@ -35,7 +35,7 @@ nixpkgs.overlays = [ inputs.lumo-desktop.overlays.default ];
 Run once:
 
 ```sh
-nix run git+ssh://git@github.com/tesla-radulovic/lumo-desktop.git
+nix run github:tesla-radulovic/lumo-desktop
 ```
 
 ## Packaging notes
